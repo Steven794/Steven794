@@ -24,6 +24,7 @@
 
 ## Meus Status
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=omarformiga&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Steven794&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Steven794&layout=compact&langs_count=7&theme=dark"/>
 </div>
