@@ -33,3 +33,4 @@ Explorando o mundo da tecnologia, programando e aprendendo novas tecnologias. Al
   <br>
   <img src="https://streak-stats.demolab.com?user=Steven794&theme=dark&hide_border=false" alt="GitHub Streak" />
 </div>
+[![card](https://github-readme-stats.vercel.app/api?username=iuricode&theme=default)](https://github.com/anuraghazra/github-readme-stats)
