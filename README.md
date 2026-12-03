@@ -14,7 +14,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou estudante de **Ciência da Computação** na **CESAR School** (Recife, PE), apaixonado por tecnologia, resolução de problemas e segurança da informação.
+Sou estudante de **Ciência da Computação** na **CESAR School** (Recife, PE), interessado por tecnologia, resolução de problemas e segurança da informação.
 
 - 🔭 **Atualmente:** Desenvolvendo projetos práticos em Python, Web e prototipagem com hardware/Arduino.
 - 🛡️ **Áreas de Interesse:** Cibersegurança, Desenvolvimento de Software, Ciência de Dados e Machine Learning.
