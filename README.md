@@ -19,7 +19,7 @@ Sou estudante de **Ciência da Computação** na **CESAR School** (Recife, PE), 
 - 🔭 **Atualmente:** Desenvolvendo projetos práticos em Python, Web e prototipagem com hardware/Arduino.
 - 🛡️ **Áreas de Interesse:** Cibersegurança, Desenvolvimento de Software, Ciência de Dados e Machine Learning.
 - 🌱 **Aprendendo:** Arquitetura de sistemas, redes de computadores, segurança ofensiva/defensiva e novas tecnologias
-- 🌐 **Portfólio & Contato:**
+- 🌐 **Contato:**
 
 <p align="left">
   <a href="https://www.linkedin.com/in/steven-xu-89130a412/" target="_blank">
