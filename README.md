@@ -1,20 +1,37 @@
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Steven794/Steven794/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Steven794/Steven794/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Steven794/Steven794/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+Steven+Xu+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+CESAR+School;Focado+em+Desenvolvimento+de+Software+%26+Cyberseguran%C3%A7a" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Steven794/Steven794/output/pacman-contribution-graph-dark.svg" alt="Pacman animation" />
+</div>
+
+---
 
 # Steven Xu 
 
-### Estudante de Ciência da Computação 💻
-Explorando o mundo da tecnologia, programando e aprendendo novas tecnologias. Além disso, tenho curiosidade pelo mundo de Cibersegurança.
+### 👨‍💻 Sobre Mim
 
-## Sobre Mim 🧑‍💻
-- Sou aluno da CESAR School, graduando no curso de Ciência da Computação.
-- Exploro diversas áreas da computação, principalmente o mundo de Cibersegurança, e tenho interesse na parte de hardware.
-- Estou constantemente aprendendo novas ferramentas/tecnologias e fazendo projetos.
+Sou estudante de **Ciência da Computação** na **CESAR School** (Recife, PE), apaixonado por tecnologia, resolução de problemas e segurança da informação.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGRkZGRiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEwNSAwLTIgLjg5NS0yIDJ2MTRjMCAxLjEwNS44OTUgMiAyIDJoMTRjMS4xMDUgMCAyLS44OTUgMi0ydi0xNGMwLTEuMTA1LS44OTUtMi0yLTJ6bS0xMSA2LjV2OS41aC0zdi05LjVoM3ptLTEuNS0xLjI1Yy0uOTY2IDAtMS43NS0uNzg0LTEuNzUtMS43NXMuNzg0LTEuNzUgMS43NS0xLjc1IDEuNzUuNzg0IDEuNzUgMS43NS0uNzg0IDEuNzUtMS43NSAxLjc1em0xMi41IDEwLjc1aC0zdi01LjI1YzAtMS4yNDItMS4wMDgtMi4yNS0yLjI1LTIuMjVzLTIuMjUgMS4wMDgtMi4yNSAyLjI1djUuMjVoLTN2LTkuNWgzdjEuMzRjLjY2LS45MiAxLjc0LTEuNTkgMy0xLjU5IDIuMDcgMCAzLjc1IDEuNjggMy43NSAzLjc1djZ6Ii8+PC9zdmc+)](https://www.linkedin.com/in/steven-xu-89130a412/)
+- 🔭 **Atualmente:** Desenvolvendo projetos práticos em Python, Web e prototipagem com hardware/Arduino.
+- 🛡️ **Áreas de Interesse:** Cibersegurança, Desenvolvimento de Software, Ciência de Dados e Machine Learning.
+- 🌱 **Aprendendo:** Arquitetura de sistemas, redes de computadores e segurança ofensiva/defensiva.
+- 🌐 **Portfólio & Contato:**
+
+<p align="left">
+  <a href="https://steven794.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio_Web-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Web" />
+  </a>
+  <a href="https://www.linkedin.com/in/steven-xu-89130a412/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
 
 ### 🛠️ Stack Tecnológica
 
@@ -26,18 +43,17 @@ Explorando o mundo da tecnologia, programando e aprendendo novas tecnologias. Al
 | **Hardware & Ferramentas** | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 ---
-## Meus Interesses
-- Cybersegurança
-- Ciência de Dados
-- Machine Learning
-- Desenvolvimento de Software
 
-## Meus Status
+### 🚀 Projetos em Destaque
+
+- **[SentinelaLog](https://github.com/Steven794/Projeto_Python)** — Sistema CRUD em Python com foco em manipulação de dados, tratamento de exceções e módulo de segurança.
+- **[Banco Digital Python](https://github.com/Steven794/banco-digital-python)** — Simulação de operações bancárias aplicando Programação Orientada a Objetos (POO).
+- **[Conversor Binário](https://github.com/Steven794/conversor-binario-python)** — Ferramenta em Python para conversão de caracteres e números para representação binária.
+---
+
+### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Steven794&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Steven794&layout=compact&langs_count=7&theme=dark"/>
-  <br>
-  <img src="https://streak-stats.demolab.com?user=Steven794&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Steven794&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven794&theme=tokyonight" alt="Top Languages" />
 </div>
-[![card](https://github-readme-stats.vercel.app/api?username=Steven794&theme=default)](https://github.com/anuraghazra/github-readme-stats)
